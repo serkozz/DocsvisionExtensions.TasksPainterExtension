@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Controls>
+    <Control Name="TasksPainterControl" DisplayName="Элемент управления метками карточек">
+        <Properties>
+            <Property Type="Name" /> 
+            <Property Type="Visibility" /> 
+            <!-- <Property Name="Url" Category="BehaviorCategory" DataType="System.String" />  -->
+        </Properties>
+        <!-- <Events>
+            <Event Name="Click" ResourceKey="ControlTypes_ClickEventProperty"/>  
+        </Events> -->
+    </Control>
+</Controls>
