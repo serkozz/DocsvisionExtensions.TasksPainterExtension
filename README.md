@@ -11,6 +11,16 @@
 `src/TasksPainterService.ts` и как использовать контрол `TasksPainterControl` в
 конструкторе разметок.
 
+## Скриншоты
+
+![Раз](./src/assets/Screen1.PNG)
+
+<p align="center">
+  <img src="./src/assets/Screen2.PNG" width="32%" alt="Два"/>
+  <img src="./src/assets/Screen3.PNG" width="32%" alt="Три"/>
+  <img src="./src/assets/Screen4.PNG" width="32%" alt="Четыре"/>
+</p>
+
 ## Возможности
 
 ### Управление метками
